@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "qreate": { "type": "http", "url": "https://mcp.qreate.gg/mcp" }
+  }
+}

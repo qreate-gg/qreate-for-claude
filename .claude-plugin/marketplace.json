@@ -1,0 +1,15 @@
+{
+  "name": "qreate",
+  "owner": {
+    "name": "Qreate Systems",
+    "url": "https://qreate.gg"
+  },
+  "plugins": [
+    {
+      "name": "qreate",
+      "source": "./",
+      "description": "Run your Discord server from a conversation with Qreate."
+    }
+  ],
+  "description": "Qreate for Claude: run your Discord server from a conversation."
+}
