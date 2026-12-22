@@ -5,7 +5,7 @@ you the exact changes, and builds them after your yes.
 
 [Website](https://qreate.gg) · [Documentation](https://docs.qreate.gg) · [Community](https://discord.gg/qreate) · [Support](https://qreate.gg/support)
 
-![Qreate](.claude-plugin/icon.png)
+[![The Discord plugin for Claude](https://qreate.gg/brand/claude-plugin/cover.png)](https://qreate.gg/claude-discord-plugin)
 
 ## What you can say
 
@@ -34,7 +34,7 @@ you the exact changes, and builds them after your yes.
 
 ## Getting started
 
-Open [Qreate in the Claude directory](https://claude.ai/directory/qreate), press Connect and sign in with Discord. Then ask:
+Open [Qreate for Discord in Claude](https://claude.ai/customize/plugins/id/a9c90729-0915-4e73-acb6-fd540b3b98d1%40anthropic-plugin-directory?via=directory), add it and sign in with Discord. Then ask:
 *"Show the Discord servers I can manage with Qreate."*
 
 You need a Qreate account and a Discord server you administer. Claude walks you through adding the Qreate bot.
