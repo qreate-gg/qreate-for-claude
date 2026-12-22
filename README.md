@@ -1,4 +1,4 @@
-# Qreate for Claude
+# Qreate for Discord
 
 **Run your Discord server from a conversation.** Tell Claude what your community needs. Qreate reads your server, shows
 you the exact changes, and builds them after your yes.
