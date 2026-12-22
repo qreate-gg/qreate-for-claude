@@ -1,6 +1,6 @@
 ---
 name: community-pulse
-description: Tell a Discord server admin what is going on in their community: sum up a channel they name, find questions nobody answered, and work through support tickets, with replies sent only after their go-ahead.
+description: "Tell a Discord server admin what is going on in their community: sum up a channel they name, find questions nobody answered, and work through support tickets, with replies sent only after their go-ahead."
 ---
 
 # Community pulse

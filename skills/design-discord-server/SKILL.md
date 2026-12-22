@@ -1,6 +1,6 @@
 ---
 name: design-discord-server
-description: Help the owner of a connected Discord server choose a consistent naming style for categories and channels, then preview and apply the agreed structure or renames.
+description: "Help the owner of a connected Discord server choose a consistent naming style for categories and channels, then preview and apply the agreed structure or renames."
 ---
 
 # Choose a naming style

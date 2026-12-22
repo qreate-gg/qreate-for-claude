@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: First run after the person connects Qreate. Use it once, right after setup or when they ask how to start; it gets their Discord server ready and ends with one small, approved change.
+description: "First run after the person connects Qreate. Use it once, right after setup or when they ask how to start; it gets their Discord server ready and ends with one small, approved change."
 ---
 
 # Get started with Qreate

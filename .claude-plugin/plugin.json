@@ -17,7 +17,7 @@
     "moderation",
     "automation"
   ],
-  "icon": "assets/icon.png",
+  "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://qreate.gg/discord-mcp",
   "supportUrl": "https://qreate.gg/support",
   "privacyPolicyUrl": "https://qreate.gg/legal/privacy",

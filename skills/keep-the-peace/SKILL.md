@@ -1,6 +1,6 @@
 ---
 name: keep-the-peace
-description: Help a Discord server admin handle trouble: find out who did what (audit log, moderation cases, warnings, AutoMod rules) and review individual actions where available. Always show the consequences and wait for explicit approval.
+description: "Help a Discord server admin handle trouble: find out who did what (audit log, moderation cases, warnings, AutoMod rules) and review individual actions where available. Always show the consequences and wait for explicit approval."
 ---
 
 # Keep the peace

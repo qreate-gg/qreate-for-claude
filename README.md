@@ -5,7 +5,7 @@ you the exact changes, and builds them after your yes.
 
 [Website](https://qreate.gg) · [Documentation](https://docs.qreate.gg) · [Community](https://discord.gg/qreate) · [Support](https://qreate.gg/support)
 
-![Qreate](assets/icon.png)
+![Qreate](.claude-plugin/icon.png)
 
 ## What you can say
 

@@ -1,6 +1,6 @@
 ---
 name: post-announcements
-description: Write and post a Discord announcement that looks designed, not typed: event, update, giveaway, welcome or changelog, with an embed, buttons and a picture, previewed before it is posted.
+description: "Write and post a Discord announcement that looks designed, not typed: event, update, giveaway, welcome or changelog, with an embed, buttons and a picture, previewed before it is posted."
 ---
 
 # Post an announcement that looks designed

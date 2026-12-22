@@ -1,6 +1,6 @@
 ---
 name: present-the-result
-description: Present a completed or partially applied Qreate server setup as a designer's handover, or explain the outcome of a specific past server run when asked.
+description: "Present a completed or partially applied Qreate server setup as a designer's handover, or explain the outcome of a specific past server run when asked."
 ---
 
 # Present the result

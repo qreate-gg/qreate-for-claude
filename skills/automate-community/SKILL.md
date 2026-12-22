@@ -1,6 +1,6 @@
 ---
 name: automate-community
-description: Set up welcome and onboarding flows, reminders, events or ticket panels for a connected Discord community when its owner wants recurring tasks to run automatically.
+description: "Set up welcome and onboarding flows, reminders, events or ticket panels for a connected Discord community when its owner wants recurring tasks to run automatically."
 ---
 
 # Automate a community

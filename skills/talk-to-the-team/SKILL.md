@@ -1,6 +1,6 @@
 ---
 name: talk-to-the-team
-description: Reach the people behind Qreate from the chat. Use it when something on the person's Discord server did not work, when they have a wish or a question for the Qreate team, or when they ask what came of an earlier request.
+description: "Reach the people behind Qreate from the chat. Use it when something on the person's Discord server did not work, when they have a wish or a question for the Qreate team, or when they ask what came of an earlier request."
 ---
 
 # Talk to the Qreate team
