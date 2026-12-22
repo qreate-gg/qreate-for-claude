@@ -1,7 +1,7 @@
 {
   "name": "qreate",
   "displayName": "Qreate for Discord",
-  "version": "2.6.0",
+  "version": "2.6.1",
   "description": "Run your Discord server from a conversation: design its look, set up welcome and ticket flows, post announcements, keep the peace and catch up on what members say. Every change is previewed and applied only after your yes, then handed over with a clear summary.",
   "author": {
     "name": "Qreate Systems",

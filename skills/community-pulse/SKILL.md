@@ -8,7 +8,7 @@ description: "Tell a Discord server admin what is going on in their community: s
 Use it when the person asks "what are people talking about in #general?", "did anyone ask something we missed?", "what's new in tickets?" or wants a morning catch-up.
 
 1. Call qreate_list_servers and match the server. Call qreate_get_channels if the channel is named loosely, and confirm which one.
-   For a server overview or growth question, call qreate_read_community_stats when available for 7, 30 or 90 days. Show joins, leaves, net change, messages, the first and latest observed member counts with dates, and the installation date separately. Explain missing observations and that today is partial. Never imply correlation proves causation or infer live online numbers. For public case study text, use verified figures with the observation dates and the owner's permission.
+   For a server overview or growth question, call qreate_read_community_stats when available for 7, 30 or 90 days. Show joins, leaves, net change, messages, the first and latest observed member counts with dates, and the day Qreate joined separately. Explain missing observations and that today is partial. Never imply correlation proves causation or infer live online numbers. For public case study text, use verified figures with the observation dates and the owner's permission.
 2. **Channels.** Call qreate_read_channel for the channel the person asked about (default 25 messages; more only if they want a longer look, at most 50 per call, older ones with before). Read only channels the person named or agreed to. Qreate reads them at that moment and keeps no copy; say so if asked.
 3. Present a short pulse, not a transcript:
    - **In one line**: the mood and the main topic.

@@ -32,18 +32,10 @@ you the exact changes, and builds them after your yes.
 | [present-the-result](skills/present-the-result/SKILL.md) | A designer's handover: server map, role colours, what runs by itself, how to undo. |
 | [talk-to-the-team](skills/talk-to-the-team/SKILL.md) | Write to the people behind Qreate and read their answer in the chat. |
 
-## Install
+## Getting started
 
-**Claude on the web, desktop and phone:** open [Qreate in the Claude directory](https://claude.ai/directory/qreate) and press Connect.
-
-**Claude Code:**
-
-```text
-/plugin marketplace add qreate-gg/qreate-for-claude
-/plugin install qreate@qreate
-```
-
-Then ask: *"Show the Discord servers I can manage with Qreate."*
+Open [Qreate in the Claude directory](https://claude.ai/directory/qreate), press Connect and sign in with Discord. Then ask:
+*"Show the Discord servers I can manage with Qreate."*
 
 You need a Qreate account and a Discord server you administer. Claude walks you through adding the Qreate bot.
 
